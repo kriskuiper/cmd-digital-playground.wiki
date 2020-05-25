@@ -1,0 +1,1 @@
+About creating a new page in Storyblok
