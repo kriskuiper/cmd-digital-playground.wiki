@@ -1,1 +1,1 @@
-Made with :sparkling_heart: by [Deanna Bosschert](), [Gijs Laarman](https://github.com/gijslaarman) & [Kris Kuiper](https://github.com/kriskuiper)
+Made with :sparkling_heart: by [Deanna Bosschert](https://github.com/deannabosschert), [Gijs Laarman](https://github.com/gijslaarman) & [Kris Kuiper](https://github.com/kriskuiper)
