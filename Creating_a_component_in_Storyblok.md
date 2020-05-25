@@ -1,0 +1,1 @@
+About creating a component in Storyblok
