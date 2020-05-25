@@ -1,0 +1,1 @@
+Some coding guidelines to adhere to
