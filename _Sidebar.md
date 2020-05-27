@@ -6,6 +6,7 @@
     - [Creating a new page in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-new-page-in-Storyblok)
     - [Documenting your component in Storybook](https://github.com/kriskuiper/cmd-digital-playground/wiki/Documenting-your-component-in-Storybook)
 3. [Component guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Component-guidelines) :policeman:
+ - [Accessibility concerns]
 4. [Working with API's](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-API's) :monkey:
     - [Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Storyblok-api)
 5. [Coding guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Coding-guidelines) :nerd_face:
