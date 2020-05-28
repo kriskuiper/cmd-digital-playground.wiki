@@ -9,9 +9,10 @@
 * [Creating a new page in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-new-page-in-Storyblok)
 * [Documenting your component in Storybook](https://github.com/kriskuiper/cmd-digital-playground/wiki/Documenting-your-component-in-Storybook)
 
-## &#9881; 🗒️ Guidelines
-* :policeman: [Component guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Component-guidelines) 
-* :nerd_face: [Coding guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Coding-guidelines)
+## 👮‍♂️ Guidelines
+*  [Component guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Component-guidelines) 
+*  [Coding guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Coding-guidelines)
+*  [Best practices per web feature](https://github.com/kriskuiper/cmd-digital-playground/wiki/Best-practices)
 
 ## 🐒 API's
 * [Working with API's](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-API's)
