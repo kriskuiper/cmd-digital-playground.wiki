@@ -4,6 +4,7 @@
 3. [How the project works technically]()
 
 ## About the project
+The CMD Digital Playground is a component library on the one side, on the other side content managers should be able to use the created components to create pages which in turn make the CMD website.
 
 ### Built on a headless stack ([JAMStack]()) 
 The website is built on a modern, headless stack that's sometimes called the JAMStack. JAM stands for Javascript, Api's and Markup. 
@@ -49,6 +50,13 @@ All data has to be displayed on a page, right? That's where markup comes in. Don
 
         # Site's components and layouts
         |-_includes
+            |-components # All components the website uses
+                |-my-component
+                    |-my-component.html
+                    |-my-component.scss
+                    |-my-component.js
+            |-layouts
+                |-default.html # The default layout, you could create more different layouts if needed
 
         # Site's route structure with pages; an about.html here would create a `/about` page etc.
         |-*.html
