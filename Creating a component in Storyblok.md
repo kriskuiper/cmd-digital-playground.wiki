@@ -1,9 +1,8 @@
 ## Table of contents
-1. The component overview
-2. Adding a component
-3. Adding fields
-4. Changing the field type
-5. Implementing a component in a page
+1. [The component overview](#the-component-overview)
+2. [Adding a component](#defining-your-components-schema)
+3. [Adding fields](#adding-fields-to-your-component)
+4. [Changing the field type](#changing-the-field-type)
 
 ## The component overview
 In the left sidebar, go to `components`. Here you'll find all schema's for components, including those of pages and other site components. The folder you want to create your component in is the `cmd-components` folder, so click that folder. You should see something like the following:
