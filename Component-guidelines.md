@@ -3,6 +3,8 @@
 On this page you'll find our guidelines in this project per component and some general best practices.
 Each component will be documented with their own custom guideline.
 
+#
+
 Per component:
 - Coding guidelines (scss, bem, etc)
 - Semantics (vanuit MDN)
@@ -45,3 +47,5 @@ Per component:
 
 Additional useful inspiration:
 - https://www.uxmatters.com/mt/archives/2017/03/design-for-fingers-touch-and-people-part-1.php
+- http://styleguides.io/examples.html
+- https://loading.io/flexbox/
