@@ -4,6 +4,8 @@ Here, you'll find the following subjects:
 # 📚  Project
 Assignment, concept, iterations & more.
 * [About the playground](https://github.com/kriskuiper/cmd-digital-playground/wiki/About-the-playground).  
+* [Techstack](https://github.com/kriskuiper/cmd-digital-playground/wiki/techstack)   
+
 
 # 🤔  How to's
 * [How to's](https://github.com/kriskuiper/cmd-digital-playground/wiki/How-to's)  
