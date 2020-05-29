@@ -28,6 +28,9 @@ Development guidelines per component and in general (accessibility, performance,
 General coding guidelines (no semicolons, etc)   
 * [Coding guidelines](https://github.com/kriskuiper/cmd-digital-playground/wiki/Coding-guidelines)   
 
+Best practices per web feature
+*  [Best practices per web feature](https://github.com/kriskuiper/cmd-digital-playground/wiki/Best-practices)
+
 
 # 🐒 API's
 Some general tips&tricks about working with API's.
