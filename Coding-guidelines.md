@@ -1,6 +1,53 @@
 Some coding and/or collaboration guidelines to adhere to.
 
-## 👍🏽 Best practices
+# Project board
+We make use of a project board (trello, kanban, etc) to keep track of our sprints and to-do's so we won't lose sight of our current goals.
+
+![screenshot of current project board]()
+
+
+# Issues
+Issues are basically to-do's.   
+If something needs to be done (feature added, bug fixed, refactoring, etc), you 'open an issue' for this.
+Go to [issues](https://github.com/kriskuiper/cmd-digital-playground/issues), press 'new issue' and briefly describe the to-do in the title.
+
+
+
+We've got a template for Issues, when you try to open an Issue you will also see this template by default.
+
+```
+## Description
+*Replace this paragraph with a brief description of the issue. What is there to be done?*
+
+## Acceptance criteria
+*Replace this paragraph with a list of acceptance criteria (what is the 'definition of done?')*
+
+```
+
+# Pull Requests
+We've got a template for PR's, whenever you open a PR you will also see this template by default.
+
+```
+## Description
+*Replace this paragraph with a description of what your PR does. It should describe what functionality you added and how that affects the project.*
+
+## Testing
+*Replace this paragraph with a description of how a reviewer can test the functionality or bug fix you added to the project.*
+
+## To do after merging this PR (optional)
+*If something has to be done after merging this PR, than you can describe it here.*
+
+```
+
+# Branches
+For features, do feat/
+for readme, do docs/
+
+# Commits
+https://gist.github.com/brianclements/841ea7bffdb01346392c
+
+
+# 👍🏽 Best practices
 - Work in branches, even if it's a one-man project. It helps staying focused on one feature until it's finished, and keeps your from doing 10 different things at the same time. Saves you merge conflicts, too. In this project you can only collaborate via Pull Requests anyways, so branches are mandatory.
 - ^ also helps with 'closing' a feature, so you are more likely to move on to the next. Too little time, too much ideas.
 - Commit early, commit often.
