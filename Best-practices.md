@@ -71,6 +71,7 @@ Custom fonts sometimes contain the icons needed to describe the categories. If t
 ### Tools
 - Turn your custom fonts off via either phone or browser settings
 
+*****
 
 ## Color && Colorblindness
 ### Best practices
@@ -198,7 +199,7 @@ http://stackoverflow.com/questions/2336522/png-vs-gif-vs-jpeg-vs-svg-when-best-t
 *****
 
 
-# Javascript
+## Javascript
 
 ### Best practices
 - Follow basic PE reason; try to make as much functionality of your website work as possible in HTML/CSS only, then enhance with JS.
