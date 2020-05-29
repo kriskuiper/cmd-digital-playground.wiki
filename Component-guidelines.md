@@ -7,6 +7,22 @@ Per component:
 - Semantics (from MDN)
 - Screenshot of current component (add near the end of the project)
 
+<details>
+  <summary><strong>Table of Contents</strong> (click to expand)</summary>
+
+  <!-- toc -->
+- [Component guidelines & general things](#component-guidelines---general-things)
+- [Accessibility](#accessibility)
+  * [Forms](#forms)
+  * [Layout/readability](#layout-readability)
+  * [Animation](#animation)
+  * [Mobile/touch](#mobile-touch)
+  * [Controls](#controls)
+  * [Content](#content)
+<!-- tocstop -->
+
+</details>
+
 # Accessibility
 
 ## Forms
