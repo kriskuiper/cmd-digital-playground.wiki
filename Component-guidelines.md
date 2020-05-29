@@ -112,7 +112,7 @@ Terms like "click here" and "read more" do not provide any context. Some people 
 Centered-aligned or justified text is difficult to read.
 
 # Semantics
-MDN things
+MDN things, will be added during/at the end of the project.
 
 # Screenshots
-- Screenshot of current component (add near the end of the project)
+- Screenshot of current components in the website (add near the end of the project)
