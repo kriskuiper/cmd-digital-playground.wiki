@@ -7,15 +7,15 @@ We make use of a project board (trello, kanban, etc) to keep track of our sprint
 
 
 # Issues
-Issues are basically to-do's.   
+Issues are basically our to-do's for this project.   
 If something needs to be done (feature added, bug fixed, refactoring, etc), you 'open an issue' for this.
-Go to [issues](https://github.com/kriskuiper/cmd-digital-playground/issues), press 'new issue' and briefly describe the to-do in the title.
+Go to [issues](https://github.com/kriskuiper/cmd-digital-playground/issues), press 'new issue' and briefly describe the to-do in the title first.
 
-
-
-We've got a template for Issues, when you try to open an Issue you will also see this template by default.
+We've got a template for issues, when you try to open an issue you will also see this template by default.
 
 ```
+## Title (describe the to-do)
+
 ## Description
 *Replace this paragraph with a brief description of the issue. What is there to be done?*
 
