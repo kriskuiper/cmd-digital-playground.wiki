@@ -80,3 +80,13 @@ A skip link can be used to provide quick access to the main content of a page or
 
 - Identify links that open in a new window.   
 Doing this will help people understand what will happen when activating the link. Ideally this information should be communicated in a way that is available to all users. While this technique is technically not required for compliance, it is an often-cited area of frustration for many different kinds of assistive technology users.
+
+## Content
+- Use plain language and avoid figures of speech, idioms, and complicated metaphors.  
+Write content at an 8th grade reading level.
+
+- Make sure that button, a, and label element content is unique and descriptive.   
+Terms like "click here" and "read more" do not provide any context. Some people navigate using a list of all buttons or links on a page or view. When using this mode, the terms indicate what will happen if navigated to or activated.
+
+- Use left-aligned text for left-to-right languages, and right-aligned text for right-to-left languages.   
+Centered-aligned or justified text is difficult to read.
