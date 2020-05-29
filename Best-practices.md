@@ -48,8 +48,7 @@ In this chapter we're gonna state a few standard web features that play a big ro
 </details>
 
 ## Custom fonts
-#### Icon fonts
-Custom fonts sometimes contain the icons needed to describe the categories. If the font isn't loaded though, it doesn't look good and the icons will probably be displayed as squares or random letters. A font may be taken offline aswell, you'll never know.
+> Icon fonts, for example, contain icons that probably will be used to describe the categories/index on a webpage. If the font isn't loaded though, it doesn't look good and the icons will probably be displayed as squares or random letters. A font may be taken offline aswell, you'll never know.
 
 ### Best practices
 - Use SVG or PNG for icons
