@@ -1,11 +1,10 @@
-# Component guidelines & general things
+# Component guidelines
 On this page you'll find our guidelines in this project per component and some general best practices.
 Each component will be documented with their own custom guideline.
 
 Per component:
 - Accessibility guidelines
 - Semantics (from MDN)
-- Screenshot of current component (add near the end of the project)
 
 <details>
   <summary><strong>Table of Contents</strong> (click to expand)</summary>
@@ -19,6 +18,11 @@ Per component:
   * [Mobile/touch](#mobile-touch)
   * [Controls](#controls)
   * [Content](#content)
+- [Semantics](#semantics)
+  * [iets](#iets)
+- [Screenshots](#screenshots)
+  * [iets](#iets)
+
 <!-- tocstop -->
 
 </details>
@@ -106,3 +110,9 @@ Terms like "click here" and "read more" do not provide any context. Some people 
 
 - Use left-aligned text for left-to-right languages, and right-aligned text for right-to-left languages.   
 Centered-aligned or justified text is difficult to read.
+
+# Semantics
+MDN things
+
+# Screenshots
+- Screenshot of current component (add near the end of the project)
