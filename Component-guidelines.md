@@ -1,14 +1,13 @@
 # Component guidelines & general things
-
 On this page you'll find our guidelines in this project per component and some general best practices.
 Each component will be documented with their own custom guideline.
 
 Per component:
-- Coding guidelines (scss, bem, etc)
-- Semantics (vanuit MDN)
-- Screenshot of current component
+- Accessibility guidelines
+- Semantics (from MDN)
+- Screenshot of current component (add near the end of the project)
 
-# Components
+# Accessibility
 
 ## Forms
 - All inputs in a form are associated with a corresponding label element.   
@@ -47,6 +46,7 @@ Certain kinds of strobing or flashing animations will trigger seizures. Others m
 ## Mobile/touch
 Things to check to best support different device form factors.
 
+- Design mobile first   
 - Test on mobile and tablet   
 - Check that the site can be rotated to any orientation.   
 Does the site only allow portrait orientation?
