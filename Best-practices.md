@@ -211,8 +211,7 @@ http://stackoverflow.com/questions/2336522/png-vs-gif-vs-jpeg-vs-svg-when-best-t
 
 ### Why do this?
 - I completely turn off JavaScript when I have already read 3 free newspaper articles and want to read a 4th one and usually forget about that when I switch tabs. Sometimes I spend 5 minutes on that other tab clicking on a button that won't work without JS.
-- Koop will definitely turn off JavaScript
-- That are probably the only two cases but it's a good practice to take the possibility into account due to other minor/'edge' cases
+- That is probably the only proper case but it's a good practice to take the possibility into account due to other minor/'edge' cases
 - CDN's, proxies, errors, adblockers, noScript plugin, content blockers etc may mess with your JS
 - Parser will stop at an error anyways so booooooooo
 
