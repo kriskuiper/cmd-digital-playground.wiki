@@ -10,19 +10,21 @@ Assignment, concept, iterations & more.
 # 🤔  How to's
 * [How to's](https://github.com/kriskuiper/cmd-digital-playground/wiki/How-to's)  
 
-## Templating Engine
+### Templating Engine
 How to work with Nunjucks within this project
 * [Working with Nunjucks](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-Nunjucks)  
  
-## Creating in Storyblok
+### Creating in Storyblok
 * * [General manual for our use of Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Manual-use-of-Storyblok)  
 * [Creating a component in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-component-in-Storyblok)  
 * [Creating a new page in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-new-page-in-Storyblok)   
 * [Creating/adding content (text) in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Add-content-in-Storyblok)   
 
-## Documenting in Storybook
+### Documenting in Storybook
 How to document your newly designed component in Storybook   
-* [Documenting your component in Storybook](https://github.com/kriskuiper/cmd-digital-playground/wiki/Documenting-your-component-in-Storybook)   
+* [Documenting your component in Storybook](https://github.com/kriskuiper/cmd-digital-playground/wiki/Documenting-your-component-in-Storybook)
+
+---   
 
 # 👮 Guidelines
 Development guidelines per component and in general (accessibility, performance, etc)   
