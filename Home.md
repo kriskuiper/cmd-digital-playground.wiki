@@ -14,7 +14,6 @@ How to work with Nunjucks within this project
 * [Working with Nunjucks](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-Nunjucks)  
  
 ### Creating in Storyblok
-* [General manual for our use of Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Manual-use-of-Storyblok)  
 * [Creating a component in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-component-in-Storyblok)  
 * [Creating a new page in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-new-page-in-Storyblok)   
 * [Creating/adding content (text) in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Add-content-in-Storyblok)   
