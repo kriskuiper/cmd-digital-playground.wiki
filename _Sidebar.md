@@ -4,7 +4,6 @@
 * [Techstack](https://github.com/kriskuiper/cmd-digital-playground/wiki/techstack)
 
 ## 🤔 How to's
-* [How to's](https://github.com/kriskuiper/cmd-digital-playground/wiki/How-to's)
 * [Creating a component in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-component-in-Storyblok)
 * [Creating a new page in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-new-page-in-Storyblok)
 * [Documenting your component in Storybook](https://github.com/kriskuiper/cmd-digital-playground/wiki/Documenting-your-component-in-Storybook)
