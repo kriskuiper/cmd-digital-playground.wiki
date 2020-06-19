@@ -8,8 +8,6 @@ Assignment, concept, iterations & more.
 
 
 # 🤔  How to's
-* [How to's](https://github.com/kriskuiper/cmd-digital-playground/wiki/How-to's)  
-
 ### Templating Engine
 How to work with Nunjucks within this project
 * [Working with Nunjucks](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-Nunjucks)  
