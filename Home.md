@@ -14,7 +14,7 @@ Assignment, concept, iterations & more.
 
 ### Documenting in Storybook
 How to document your newly designed component in Storybook   
-* [Documenting your component in Storybook](https://github.com/kriskuiper/cmd-digital-playground/wiki/Documenting-your-component-in-Storybook)
+* (Backlog)
 
 ---   
 
@@ -27,14 +27,6 @@ General coding guidelines (no semicolons, etc)
 
 Best practices per web feature
 *  [Best practices per web feature](https://github.com/kriskuiper/cmd-digital-playground/wiki/Best-practices)
-
-
-# 🐒 API's
-Some general tips&tricks about working with API's.
-* [Working with API's](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-API's)  
-
-About working with Storyblok's API 
-* [Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Storyblok-api)   
 
 # 🤯  FAQ
 * [Frequently Asked Questions](https://github.com/kriskuiper/cmd-digital-playground/wiki/FAQ)   
