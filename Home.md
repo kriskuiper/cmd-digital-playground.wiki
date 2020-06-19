@@ -5,6 +5,7 @@ Here, you'll find the following subjects:
 Assignment, concept, iterations & more.
 * [About the playground](https://github.com/kriskuiper/cmd-digital-playground/wiki/About-the-playground).  
 * [Techstack](https://github.com/kriskuiper/cmd-digital-playground/wiki/techstack)   
+* [Design Rationale](https://cmd-digital-playground.gitbook.io/design-rationale-cmd-digital-playground/)
 
 
 # 🤔  How to's
