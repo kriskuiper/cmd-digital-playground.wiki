@@ -7,16 +7,10 @@ Assignment, concept, iterations & more.
 * [Techstack](https://github.com/kriskuiper/cmd-digital-playground/wiki/techstack)   
 * [Design Rationale](https://cmd-digital-playground.gitbook.io/design-rationale-cmd-digital-playground/)
 
-
 # 🤔  How to's
-### Templating Engine
-How to work with Nunjucks within this project
-* [Working with Nunjucks](https://github.com/kriskuiper/cmd-digital-playground/wiki/Working-with-Nunjucks)  
- 
 ### Creating in Storyblok
 * [Creating a component in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-component-in-Storyblok)  
-* [Creating a new page in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Creating-a-new-page-in-Storyblok)   
-* [Creating/adding content (text) in Storyblok](https://github.com/kriskuiper/cmd-digital-playground/wiki/Add-content-in-Storyblok)   
+* [Creating a new page in Storyblok && adding content in Storyblok](https://vimeo.com/430668760)   
 
 ### Documenting in Storybook
 How to document your newly designed component in Storybook   
