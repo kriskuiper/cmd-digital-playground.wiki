@@ -4,11 +4,8 @@ Each component will be documented with their own custom guideline.
 
 Per component:
 - Accessibility guidelines
-- Semantics (from MDN)
 
-<details>
-  <summary><strong>Table of Contents</strong> (click to expand)</summary>
-
+## Table of Contents
   <!-- toc -->
 - [Component guidelines & general things](#component-guidelines---general-things)
 - [Accessibility](#accessibility)
@@ -18,14 +15,8 @@ Per component:
   * [Mobile/touch](#mobile-touch)
   * [Controls](#controls)
   * [Content](#content)
-- [Semantics](#semantics)
-  * [iets](#iets)
-- [Screenshots](#screenshots)
-  * [iets](#iets)
 
 <!-- tocstop -->
-
-</details>
 
 # Accessibility
 
@@ -110,9 +101,3 @@ Terms like "click here" and "read more" do not provide any context. Some people 
 
 - Use left-aligned text for left-to-right languages, and right-aligned text for right-to-left languages.   
 Centered-aligned or justified text is difficult to read.
-
-# Semantics
-MDN things, will be added during/at the end of the project.
-
-# Screenshots
-- Screenshot of current components in the website (add near the end of the project)
