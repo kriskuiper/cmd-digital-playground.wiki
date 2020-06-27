@@ -3,8 +3,7 @@ Some coding and/or collaboration guidelines to adhere to.
 # Project board
 We make use of a project board (trello, kanban, etc) to keep track of our sprints and to-do's so we won't lose sight of our current goals.
 
-![screenshot of current project board]()
-
+![screenshot of our current github project board](https://paper-attachments.dropbox.com/s_4860DCE85DB864F0ABF5EC56E8F57C81808672DD36FA8B9E87243E0A3CA9FFC3_1593264413414_Screenshot+2020-06-27+at+15.26.31.png)
 
 # Issues
 Issues are basically our to-do's for this project.   
