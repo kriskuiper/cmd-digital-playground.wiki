@@ -7,7 +7,6 @@ Per component:
 
 ## Table of Contents
   <!-- toc -->
-- [Component guidelines & general things](#component-guidelines---general-things)
 - [Accessibility](#accessibility)
   * [Forms](#forms)
   * [Layout/readability](#layout-readability)
